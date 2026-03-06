@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ Im joined to Github since 2020, and active when 2023!<br>📚 I'm currently learning Grade 12th!, and coding Haxe for fun :D<br>🎯 Goals: My goals is graduate the High School<br>🎮 Game: Im like FNF and stuff!</p>
+<p align="left">✨ Im joined to Github since 2020, and active when 2023!<br>📚 I'm currently learning Grade 12th! and coding Haxe for fun :D<br>🎯 Goals: My goals is graduate the High School<br>🎮 Game: Im like FNF and stuff</p>
 
 ###
 
@@ -33,15 +33,3 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode logo"  />
 </div>
-
-###
-
-<h3 align="left">Check my states :O</h3>
-
-###
-
-<div align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=khuonghoanghuy&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
-
-###
