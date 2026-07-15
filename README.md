@@ -2,7 +2,7 @@
 
 ###
 
-<p align="left">My name is Huy1234TH, a simpler coder HaxeFlixel game guy, im still learning more about them :D</p>
+<p align="left">My name is Huy1234TH, wanna making a game with HaxeFlixel since is free lol, im still learning more about them :O</p>
 
 ###
 
@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ Im joined to Github since 2020, and active when 2023!<br>📚 I'm currently learning Grade 12th! and coding Haxe for fun :D<br>🎯 Goals: My goals is graduate the High School<br>🎮 Game: Im like FNF and stuff</p>
+<p align="left">✨ Im joined to Github since 2020, and active when 2023!<br>🎮 Game: Im playing The Sims 2, FNF (is best), some Farm Together, im a casual player.</p>
 
 ###
 
@@ -19,6 +19,7 @@
 ###
 
 <p align="left">Im Mostly code project on JoaTH Team!</p>
+<p align="left">Im also now create some game with Scrapter Engine, yessir!</p>
 
 ###
 
