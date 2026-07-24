@@ -10,7 +10,7 @@
 
 ###
 
-<p align="left">✨ Im joined to Github since 2020, and active when 2023!<br>🎮 Game: Im playing The Sims 2, FNF (is best), some Farm Together, im a casual player.</p>
+<p align="left">✨ Im joined to Github since 2020, and active when 2023!<br>🎮 Game: Im playing The Sims, FNF (is best), some Farm Together, im a casual player.</p>
 
 ###
 
