@@ -1,36 +1,21 @@
-<h1 align="left">Hello👋!</h1>
+Hi, i am not an professional haxe coder but i will try my best!!
 
-###
+Im currently working on project:
+- FNF: Pibby Apocalypse: Huy1234TH FanBuild
+- Game: Goofy Brum (My serious game!!)
+- [FNF: Bean Edition](https://gamebanana.com/mods/546953)
+- [FNF: VS Cruese (Gonna update to V-Slice version)](https://gamebanana.com/mods/499205)
+- FNF: CN Lost Episode Sneak Peak (V-Slice Port)
 
-<p align="left">My name is Huy1234TH, wanna making a game with HaxeFlixel since is free lol, im still learning more about them :O</p>
+Im used to work on:
+- [FNF: DEGAME (Modjam, we didn't win btw)](https://gamebanana.com/mods/711448)
+- [FNF: VS Common](https://gamebanana.com/mods/449197)
+- FNF: Nameless Funkin (yea is cancelled)
+- [Game: Ball Roll (not update anymore)](https://huy1234th.itch.io/ball-roll-the-game)
 
-###
+Im also port some FNF mods too:
+- FNF: Corrosion (Both 2 Version | V-Slice Port)
+- [FNF: VS Yourself (V-Slice Port)](https://gamebanana.com/mods/681402)
+- [FNF: Unknown Suffering Vity Remix (V-Slice Port)](https://gamebanana.com/mods/749556)
 
-<h2 align="left">About me</h2>
-
-###
-
-<p align="left">✨ Im joined to Github since 2020, and active when 2023!<br>🎮 Game: Im playing The Sims, FNF (is best), some Farm Together, im a casual player.</p>
-
-###
-
-<h3 align="left">My Project</h3>
-
-###
-
-<p align="left">Im Mostly code project on JoaTH Team!</p>
-<p align="left">Im also now create some game with Scrapter Engine, yessir!</p>
-
-###
-
-<h2 align="left">Im Coding with</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/haxe/haxe-original.svg" height="40" alt="haxe logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=haxeflixel" height="40" alt="haxeflixel logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="vscode logo"  />
-</div>
+Im only work on Haxe with my favourite HaxeFlixel library right now, but may wanna try other one :3
